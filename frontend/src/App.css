@@ -1,0 +1,269 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1a1a1a;
+  background: #f4f2ef;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  padding: 0.75rem 1.25rem;
+  background: #2c3e50;
+  color: #ecf0f1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.app-header-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.panel-color-picker {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.panel-color-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: rgba(236, 240, 241, 0.9);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.panel-color-swatches {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.panel-color-swatch {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  background-color: var(--swatch);
+}
+
+.panel-color-swatch.selected {
+  box-shadow: 0 0 0 2px #ecf0f1;
+  border-color: rgba(0, 0, 0, 0.35);
+}
+
+.panel-color-swatch:focus-visible {
+  outline: 2px solid #ecf0f1;
+  outline-offset: 2px;
+}
+
+.key-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.key-row input {
+  width: 220px;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid #95a5a6;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+.layout {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) minmax(320px, 1.4fr) minmax(240px, 1fr);
+  gap: 0;
+  min-height: 0;
+}
+
+@media (max-width: 960px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.panel {
+  padding: 1rem 1.1rem;
+  border-right: 1px solid #dcd7cf;
+  background: var(--panel-bg, #faf9f7);
+  overflow: auto;
+}
+
+.panel:last-child {
+  border-right: none;
+}
+
+.panel h2 {
+  margin: 0 0 0.75rem;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #5d6d7e;
+}
+
+button {
+  cursor: pointer;
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #85929e;
+  background: #fff;
+  font-size: 0.875rem;
+}
+
+button:hover:not(:disabled) {
+  background: #ebf5fb;
+}
+
+button.panel-color-swatch:hover:not(:disabled) {
+  background-color: var(--swatch);
+  filter: brightness(1.08);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.primary {
+  background: #2980b9;
+  color: #fff;
+  border-color: #2471a3;
+}
+
+button.primary:hover:not(:disabled) {
+  background: #1f6dad;
+}
+
+button.danger {
+  background: #c0392b;
+  color: #fff;
+  border-color: #a93226;
+}
+
+.muted {
+  color: #7f8c8d;
+  font-size: 0.85rem;
+}
+
+.job-card {
+  background: #fff;
+  border: 1px solid #e0dbd3;
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.job-card a {
+  color: #2980b9;
+  word-break: break-all;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+textarea.json-area {
+  width: 100%;
+  min-height: 200px;
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+  padding: 0.5rem;
+  border: 1px solid #d5d0c8;
+  border-radius: 6px;
+  resize: vertical;
+}
+
+textarea.feedback {
+  width: 100%;
+  min-height: 72px;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #d5d0c8;
+}
+
+.kb-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.kb-list li {
+  padding: 0.35rem 0;
+  border-bottom: 1px solid #ece8e2;
+  font-size: 0.9rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  background: #d5f5e3;
+  color: #1e8449;
+}
+
+.badge.warn {
+  background: #fdebd0;
+  color: #b9770e;
+}
+
+.error {
+  color: #c0392b;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.success {
+  color: #1e8449;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.version-list {
+  font-size: 0.8rem;
+  color: #566573;
+  max-height: 120px;
+  overflow: auto;
+}
+
+.version-list div {
+  margin-bottom: 0.25rem;
+}

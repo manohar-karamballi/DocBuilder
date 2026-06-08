@@ -1,0 +1,7 @@
+{
+  "title_guess": "Senior backend engineer",
+  "seniority_guess": "IC",
+  "emphasis": "tech",
+  "must_have": ["Python", "Kubernetes", "gRPC"],
+  "nice_to_have": ["AWS", "Terraform"]
+}

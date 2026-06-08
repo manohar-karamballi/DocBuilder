@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+
+.DS_Store
+
+# Local job listings and generated exports (personal data)
+jobs/
+resume-output/
+knowledge/*
+!knowledge/.gitkeep
+
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Per-run pipeline output (default base: ./runs)
+runs/

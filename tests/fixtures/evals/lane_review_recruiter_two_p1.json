@@ -1,0 +1,18 @@
+{
+  "lane": "recruiter",
+  "findings": [
+    {
+      "severity": "P1",
+      "code": "SKIM_DENSE",
+      "message": "Top third is not clearly focused on the target role family.",
+      "section": "summary"
+    },
+    {
+      "severity": "P1",
+      "code": "WEAK_VERB",
+      "message": "Multiple task-style bullets without outcomes.",
+      "section": "experience"
+    }
+  ],
+  "pass_score": 0.55
+}

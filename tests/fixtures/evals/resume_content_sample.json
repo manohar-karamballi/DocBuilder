@@ -1,0 +1,20 @@
+{
+  "summary": "Backend engineer with 8+ years building distributed services and platform APIs.",
+  "skills": ["Python", "Go", "Kubernetes", "gRPC", "PostgreSQL"],
+  "experience": [
+    {
+      "title": "Staff Software Engineer",
+      "company": "Contoso",
+      "bullets": [
+        {
+          "text": "Led design of event-driven settlement pipeline; reduced p99 latency by 40% (3.2s to 1.9s) for 2M+ daily events.",
+          "metrics": ["40%", "2M+"]
+        },
+        {
+          "text": "Owned gRPC and REST APIs used by 12 internal product teams; enforced SLOs and on-call playbooks.",
+          "metrics": ["12"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[theme]
+primaryColor = "#2980b9"
+backgroundColor = "#faf9f7"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1a1a1a"
+font = "sans serif"
+
+[browser]
+# Must match how you open the app. docbuilder-ui uses 127.0.0.1; "localhost" alone can break uploads (XSRF).
+serverAddress = "127.0.0.1"
+
+[server]
+headless = true
+# Megabytes; avoids failed uploads for larger .docx templates on some hosts.
+maxUploadSize = 200
+maxMessageSize = 200
+# Local dev only (bind 127.0.0.1). Reduces file_uploader Axios/400 issues when cookies/XSRF drift.
+enableXsrfProtection = false

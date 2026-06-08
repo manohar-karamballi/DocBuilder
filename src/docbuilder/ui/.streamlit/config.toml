@@ -1,0 +1,19 @@
+# Loaded whenever the main script is ``streamlit_app.py`` (next to this folder),
+# even if you start Streamlit from another working directory. The repo-root
+# ``.streamlit/config.toml`` only applies when $CWD is the project root.
+
+[theme]
+primaryColor = "#2980b9"
+backgroundColor = "#faf9f7"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1a1a1a"
+font = "sans serif"
+
+[browser]
+serverAddress = "127.0.0.1"
+
+[server]
+headless = true
+maxUploadSize = 200
+maxMessageSize = 200
+enableXsrfProtection = false

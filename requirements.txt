@@ -1,0 +1,52 @@
+Use a new terminal, cd into the repo, activate the venv, install extras once, then start the UI you want.
+
+Streamlit UI (main app) — http://127.0.0.1:8501
+cd "/Users/manohar/Desktop/Manohar/GENAI projects/DocBuilder"
+source .venv/bin/activate
+python3 -m pip install -e ".[ui]"
+docbuilder-ui	
+(Your .env with GEMINI_API_KEY in that folder will be picked up when Streamlit starts.)
+
+
+====
+
+
+React + API — http://localhost:5173 (needs API on 8000)
+Terminal 1 — API
+
+cd "/Users/manohar/Desktop/Manohar/GENAI projects/DocBuilder"
+source .venv/bin/activate
+python3 -m pip install -e ".[web]"
+docbuilder-web
+Terminal 2 — frontend
+
+cd "/Users/manohar/Desktop/Manohar/GENAI projects/DocBuilder/frontend"
+npm install
+npm run dev
+Then open http://localhost:5173 in the browser (Vite proxies /api to http://127.0.0.1:8000).
+
+If you don’t have a venv yet:
+
+
+cd "/Users/manohar/Desktop/Manohar/GENAI projects/DocBuilder"
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install --upgrade pip
+===
+
+ou don’t need three terminals unless you’re running both stacks at once.
+
+There are two different apps:
+
+1) Streamlit only → 1 terminal
+One process (docbuilder-ui). Open http://127.0.0.1:8501. No npm, no second server.
+
+2) React + FastAPI → 2 terminals
+Terminal A: Python API (docbuilder-web on port 8000).
+Terminal B: Vite dev server (npm run dev on port 5173).
+The browser talks to 5173; the frontend proxies API calls to 8000. That’s why you need two processes — not three.
+
+“Three” only happens if you literally run Streamlit in one terminal and the React + API pair in two more (unusual; pick one UI).
+
+Summary: Pick Streamlit = one terminal. Pick React = two terminals (API + frontend).
+

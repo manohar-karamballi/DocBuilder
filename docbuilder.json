@@ -1,0 +1,29 @@
+{
+  "runs_dir": "runs",
+  "jobs_spreadsheet": "jobs/listings.xlsx",
+  "inputs_dir": "knowledge",
+  "outputs_dir": "resume-output",
+  "export_defaults": {
+    "resume_stem": "Candidate_Engineering_Leader",
+    "cover_letter_stem": "Candidate_Cover_Letter"
+  },
+  "default_batch_docx_template": "knowledge/resume_template.docx",
+  "greenhouse_board_by_host": {
+    "careersatdoordash.com": "doordashusa"
+  },
+  "candidate_profile": {
+    "name": "Jane Doe",
+    "gender": "Prefer not to say",
+    "education": "Bachelor of Science, Computer Science",
+    "email": "jane.doe@example.com",
+    "phone": "555 010 0000",
+    "Willingness_to_travel": "Yes",
+    "Willingness_to_relocate": "Yes",
+    "Can_start_immediately": "Yes",
+    "field_mappings": {
+      "Willingness_to_travel": ["willing to travel", "travel required", "amount of travel"],
+      "Willingness_to_relocate": ["willing to relocate", "relocation", "open to relocation"],
+      "Can_start_immediately": ["start immediately", "available to start", "earliest start date"]
+    }
+  }
+}
