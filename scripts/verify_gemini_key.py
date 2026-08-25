@@ -4,7 +4,7 @@ Minimal Gemini call to verify the API key (no JSON schema, no app logic).
 
 Usage (from repo root, venv active):
 
-  export GEMINI_API_KEY=AIzaSyAgDE4CAzkAa8AyiY2DvpF3a4t5nMjRrvU
+  export GEMINI_API_KEY="" # get your key from Gemini studio.
   # or:  export GOOGLE_API_KEY=your_key
   python3 scripts/verify_gemini_key.py
 
